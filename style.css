@@ -1,0 +1,19 @@
+#profile{
+    border: 1px solid black;
+    width: 50%;
+    margin: auto;
+    padding: 2%;
+}
+h1{
+    background-color:navy;
+    color: aliceblue;
+    text-align: center;
+}
+button{
+    background-color: chocolate;
+    color: aliceblue;
+    padding: 1%;
+    border-radius: 8%;
+}
+
+
